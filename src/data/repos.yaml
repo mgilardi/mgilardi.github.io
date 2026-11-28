@@ -235,7 +235,7 @@ repos:
     auto: { category: payload, show: true }
 
   - id: 1456389987
-    repo: ExtantApe/payload-plugin-watchlist
+    repo: ExtantApe/payload-plugin-playlists
     auto: { category: payload, show: true }
 
   - id: 1451881672
