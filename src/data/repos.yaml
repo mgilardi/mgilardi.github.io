@@ -66,6 +66,10 @@ repos:
     repo: ExtantApe/lighthouse-template
     auto: { category: other, show: true }
 
+  - id: 1459634154
+    repo: ExtantApe/MobShowdown
+    auto: { category: minecraft, show: true }
+
   - id: 1458526700
     repo: ExtantApe/MobSquad
     auto: { category: minecraft, show: true }
@@ -136,6 +140,10 @@ repos:
 
   - id: 1452242019
     repo: ExtantApe/payload-plugin-hats
+    auto: { category: payload, show: true }
+
+  - id: 1476459087
+    repo: ExtantApe/payload-plugin-invitations
     auto: { category: payload, show: true }
 
   - id: 1450675066
@@ -266,6 +274,10 @@ repos:
     repo: ExtantApe/LanternGraves
     auto: { category: minecraft, show: true }
 
+  - id: 1449907287
+    repo: ExtantApe/Wayport
+    auto: { category: minecraft, show: true }
+
   - id: 1449576250
     repo: ExtantApe/WelcomeWagon
     auto: { category: minecraft, show: true }
@@ -337,7 +349,7 @@ repos:
     auto: { category: minecraft, show: true }
 
   - id: 1449714908
-    repo: ExtantApe/Waystation
+    repo: ExtantApe/Waycave
     auto: { category: minecraft, show: true }
 
   - id: 672121217
