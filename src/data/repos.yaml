@@ -62,6 +62,10 @@ repos:
     repo: ExtantApe/BlueMapAuth
     auto: { category: minecraft, show: true }
 
+  - id: 1478239182
+    repo: ExtantApe/Handbook
+    auto: { category: other, show: true }
+
   - id: 1468031493
     repo: ExtantApe/lighthouse-template
     auto: { category: other, show: true }
@@ -216,6 +220,10 @@ repos:
 
   - id: 1456393482
     repo: ExtantApe/payload-plugin-scan
+    auto: { category: payload, show: true }
+
+  - id: 1482809375
+    repo: ExtantApe/payload-plugin-scrub
     auto: { category: payload, show: true }
 
   - id: 1444352682
