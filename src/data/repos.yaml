@@ -71,11 +71,11 @@ repos:
     auto: { category: other, show: true }
 
   - id: 1459634154
-    repo: ExtantApe/MobShowdown
+    repo: ExtantApe/MobbitMoshpit
     auto: { category: minecraft, show: true }
 
   - id: 1458526700
-    repo: ExtantApe/MobSquad
+    repo: ExtantApe/Mobbits
     auto: { category: minecraft, show: true }
 
   - id: 1453291627
