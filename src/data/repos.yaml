@@ -102,6 +102,10 @@ repos:
     repo: ExtantApe/ops-kit
     auto: { category: other, show: true }
 
+  - id: 1485299111
+    repo: ExtantApe/payload-parity
+    auto: { category: mac, show: true }
+
   - id: 1473591845
     repo: ExtantApe/payload-plugin-admin-theme
     auto: { category: payload, show: true }
