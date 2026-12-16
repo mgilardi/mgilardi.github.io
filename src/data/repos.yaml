@@ -364,6 +364,10 @@ repos:
     repo: ExtantApe/Waycave
     auto: { category: minecraft, show: true }
 
+  - id: 1497742661
+    repo: mgilardi/email-handler-testing
+    auto: { category: other, show: false, fork: true }
+
   - id: 672121217
     repo: mgilardi/feature-branch-sync
     auto: { category: other, show: false, archived: true }
