@@ -68,6 +68,8 @@ main:focus { outline: none; }
 
 /* Project index */
 .toc { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin: 0 -1.25rem; padding: 0 1.25rem; }
+/* A sticky bar that wraps to several rows would cover section headings and focused links on narrow or short screens (WCAG 2.4.11, 1.4.10), so it only sticks when there is room. */
+@media (max-width: 48rem), (max-height: 40rem) { .toc { position: static; } }
 .toc ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
 .toc a { display: inline-block; padding: 0.6rem 0; text-decoration: none; font-weight: 600; white-space: nowrap; }
 .toc a:hover { text-decoration: underline; }
