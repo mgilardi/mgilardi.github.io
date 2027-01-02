@@ -154,6 +154,10 @@ repos:
     repo: ExtantApe/payload-plugin-invitations
     auto: { category: payload, show: true }
 
+  - id: 1520884787
+    repo: ExtantApe/payload-plugin-invoices
+    auto: { category: payload, show: true }
+
   - id: 1450675066
     repo: ExtantApe/payload-plugin-kitting
     auto: { category: payload, show: true }
@@ -206,6 +210,10 @@ repos:
     repo: ExtantApe/payload-plugin-printify
     auto: { category: payload, show: true }
 
+  - id: 1520884912
+    repo: ExtantApe/payload-plugin-refunds
+    auto: { category: payload, show: true }
+
   - id: 1451502395
     repo: ExtantApe/payload-plugin-restock
     auto: { category: payload, show: true }
@@ -216,6 +224,10 @@ repos:
 
   - id: 1443439350
     repo: ExtantApe/payload-plugin-roles
+    auto: { category: payload, show: true }
+
+  - id: 1521024548
+    repo: ExtantApe/payload-plugin-route-list
     auto: { category: payload, show: true }
 
   - id: 1457697131
